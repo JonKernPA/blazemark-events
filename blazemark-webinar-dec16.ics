@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Blazemark//User Group Webinar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:blazemark-usergroup-dec2025@blazemark.com
+DTSTAMP:20251111T093700Z
+DTSTART:20251216T183000Z
+DTEND:20251216T193000Z
+SUMMARY:Blazemark Winter User Group Webinar
+DESCRIPTION:Join your peers from across the Blazemark North America customer base for a 60-minute discussion on pre-planning with the Blazemark Team.\n\nZoom Link: https://us06web.zoom.us/j/88512751967?pwd=knB4KPej2kieABwhx4HXInyZdKlBIM.1\nMeeting ID: 885 1275 1967\nPasscode: 744080
+LOCATION:https://us06web.zoom.us/j/88512751967?pwd=knB4KPej2kieABwhx4HXInyZdKlBIM.1
+STATUS:CONFIRMED
+ORGANIZER;CN=Blazemark Team:mailto:bartk@blazemark.com
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Blazemark Webinar starts in 15 minutes
+END:VALARM
+END:VEVENT
+END:VCALENDAR
